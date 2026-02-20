@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 20px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:bisque;
+    color: black;
+    line-height: 1.5;
+}
+header{
+    background: #241a1a;
+    color: white;
+    padding: 15px 20px;
+    top:0 ;
+}
+nav ul{
+    display:flex;
+    list-style: none;
+    gap: 20px;
+
+}
+nav h1{
+    font-size: 22px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight:bold;
+}
+nav ul li a:hover{
+    color: red;
+}
+.hero{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: blue;
+    padding: 20px;
+    background-color: bisque;
+
+}
+.about-text{
+    font-family:'Times New Roman', Times, serif;
+    color: rgb(218, 27, 198);
+    border: 2px solid black;
+    padding: 20px;
+    background-color: aliceblue;
+}
+#about{
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:20px;
+    border-radius: 0px;
+    margin: 5px;
+    text-align: center;
+   
+    
+}
+#skills{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 0px;
+    margin: 5px;
+    
+    text-align: center;
+
+}
+.skill-card{
+    color:rgb(218,27 , 198);
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+    border: 2px solid black;
+    padding: 20px;
+    background-color: aliceblue;
+}
+#projects{
+    border-radius: 0px;
+    margin: 5px;
+    
+    display: grid;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: center;
+    
+}
+.project{
+    text-align: left;
+    border: 2px solid black;
+    padding: 20px;
+    color: rgb(218, 27, 198);
+    background-color:aliceblue ;
+
+}
+form input{
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 2px solid black;
+    border-radius: 6px;
+    text-align: center;
+}
+footer{
+    background-color: #241a1a;
+    color: aliceblue;
+    text-align: center;
+}
+#contact{
+    text-align: center;
+    padding: 30px;
+}
